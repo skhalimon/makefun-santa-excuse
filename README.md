@@ -19,3 +19,10 @@ Writes `entry.txt` into the given directory (default `/output`).
 ## License
 
 MIT — see `LICENSE`.
+
+The joke makes Santa obey a door sign like any courier.
+Reindeer forging paperwork adds a second absurd layer.
+Waiting politely explains the delay without blaming weather.
+A permit turns magic delivery into red tape comedy.
+One sentence keeps the doorstep apology snappy.
+The parcel still arrived, just fashionably late.
